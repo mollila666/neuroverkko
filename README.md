@@ -6,4 +6,4 @@ Vain neuroverkon Python-toteutus ja ohje sen käyttöön on sijoitettu tähän a
 ## Linkit dokumentteihin
 
 - [Ohje](/Neuroverkko/Ohje.py)
-- [Neuroverkon Pyhton-toteutus ](/Neuroverkko/neuro_SGD.py)
+- [Neuroverkon Python-toteutus ](/Neuroverkko/neuro_SGD.py)
